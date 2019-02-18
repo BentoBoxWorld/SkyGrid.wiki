@@ -11,16 +11,6 @@
 <td align='left' nowrap=nowrap>skygrid.skygrid</td>
 </tr>
 <tr>
-<td align='left' nowrap=nowrap><b>/skygrid biomes</b></td>
-<td align='left' nowrap=nowrap>Main biome addon command that opens biome change GUI</td>
-<td align='left' nowrap=nowrap></td>
-</tr>
-<tr>
-<td align='left' nowrap=nowrap><b>/skygrid challenges [Level]</b></td>
-<td align='left' nowrap=nowrap>Open the challenges menu</td>
-<td align='left' nowrap=nowrap>skygrid.challenges<br>skygrid.admin.challenges</td>
-</tr>
-<tr>
 <td align='left' nowrap=nowrap><b>/skygrid go</b></td>
 <td align='left' nowrap=nowrap>Go home</td>
 <td align='left' nowrap=nowrap>skygrid.island.home</td>
