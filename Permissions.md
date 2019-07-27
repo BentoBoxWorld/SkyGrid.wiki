@@ -200,4 +200,19 @@
 <td align='left' nowrap=nowrap>true</td>
 <td align='left' nowrap=nowrap>Use the <b>/skygrid</b> command</td>
 </tr>
+<tr>
+<td align='left' nowrap=nowrap>skygrid.team.maxsize.[NUMBER]</td>
+<td align='left' nowrap=nowrap>false</td>
+<td align='left' nowrap=nowrap>Let a player to get larger team size than default value.</td>
+</tr>
+<tr>
+<td align='left' nowrap=nowrap>skygrid.island.maxhomes.[NUMBER]</td>
+<td align='left' nowrap=nowrap>false</td>
+<td align='left' nowrap=nowrap>Let a player to get more homes than default value.</td>
+</tr>
+<tr>
+<td align='left' nowrap=nowrap>skygrid.island.range.[NUMBER]</td>
+<td align='left' nowrap=nowrap>false</td>
+<td align='left' nowrap=nowrap>Let a player to get larger protection range than default value.</td>
+</tr>
 </table>
